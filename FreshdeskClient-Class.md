@@ -1,4 +1,3 @@
-# FreshdeskClient Class
 - Namespace: Freshdesk
 - Assemblies: Freshdesk.NET.dll
 
