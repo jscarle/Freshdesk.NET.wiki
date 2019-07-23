@@ -1,0 +1,34 @@
+# FreshdeskClient(String, String, String)
+Initializes a new instance of the [FreshdeskClient](https://github.com/jscarle/Freshdesk.NET/wiki/FreshdeskClient-Class) class for the specified domain name and credentials.
+
+```csharp
+public FreshdeskClient(string domainName, string username, string password)
+```
+
+## Parameters
+**domainName** _String_ The specific Freshdesk domain name to connect with.
+
+**username** _String_ The username used to authenticate with Freshdesk.
+
+**password** _String_ The password used to authenticate with Freshdesk.
+
+## Examples
+The following code example demonstrates this constructor.
+
+```csharp
+using Freshdesk;
+
+namespace ConsoleApplication
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            FreshdeskClient freshdesk = new FreshdeskClient("yourcompany.freshdesk.com", "yourapikey", "X");
+        }
+    }
+}
+```
+
+## Remarks
+Credentials can either be in the form of the username and password of an authorised Freshdesk Agent or simply the API key. If using the API key, the API key must be passed as the _username_ and X as the _password_.
