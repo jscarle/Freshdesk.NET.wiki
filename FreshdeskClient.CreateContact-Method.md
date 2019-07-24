@@ -45,4 +45,4 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-The Response StatusCode will return HttpStatusCode.Created if the contact was successfully created.
+:information_source: The Response StatusCode will return HttpStatusCode.Created if the contact was successfully created.
