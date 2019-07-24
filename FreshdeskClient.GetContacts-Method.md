@@ -45,7 +45,7 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-Caution should be used with this method. As long as the server returns a next page, results will continue to be aggregated to the list until there are no more pages. If the account contains a large number of contacts, this method may take a very long time to complete.
+:warning: Caution should be used with this method. As long as the server returns a next page, results will continue to be aggregated to the list until there are no more pages. If the account contains a large number of contacts, this method may take a very long time to complete.
 
 ***
 
@@ -95,4 +95,4 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-Caution should be used with this method. As long as the server returns a next page, results will continue to be aggregated to the list until there are no more pages. If the account contains a large number of contacts, this method may take a very long time to complete.
+:warning: Caution should be used with this method. As long as the server returns a next page, results will continue to be aggregated to the list until there are no more pages. If the account contains a large number of contacts, this method may take a very long time to complete.
