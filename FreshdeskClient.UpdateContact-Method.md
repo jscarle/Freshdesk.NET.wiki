@@ -46,4 +46,6 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-The contact's ID field must be supplied for the update to succeed. The Response StatusCode will return HttpStatusCode.OK if the contact was successfully updated.
+:warning: The contact's ID field must be supplied for the update to succeed.
+
+:information_source: The Response StatusCode will return HttpStatusCode.OK if the contact was successfully updated.
