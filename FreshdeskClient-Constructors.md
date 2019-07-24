@@ -8,9 +8,9 @@ public FreshdeskClient(string domainName, string username, string password)
 ## Parameters
 | Name | Type | Description |
 | --- | --- | --- |
-| domainName | String | The specific Freshdesk domain name to connect with. |
-| username | String | The username used to authenticate with Freshdesk. |
-| password | String | The password used to authenticate with Freshdesk. |
+| domainName | [String](https://docs.microsoft.com/en-us/dotnet/api/system.string) | The specific Freshdesk domain name to connect with. |
+| username | [String](https://docs.microsoft.com/en-us/dotnet/api/system.string) | The username used to authenticate with Freshdesk. |
+| password | [String](https://docs.microsoft.com/en-us/dotnet/api/system.string) | The password used to authenticate with Freshdesk. |
 
 ## Examples
 The following code example demonstrates this constructor.
