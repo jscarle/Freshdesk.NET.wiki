@@ -6,11 +6,11 @@ public FreshdeskClient(string domainName, string username, string password)
 ```
 
 ## Parameters
-**domainName** _String_ The specific Freshdesk domain name to connect with.
-
-**username** _String_ The username used to authenticate with Freshdesk.
-
-**password** _String_ The password used to authenticate with Freshdesk.
+| Name | Type | Description |
+| --- | --- | --- |
+| domainName | String | The specific Freshdesk domain name to connect with. |
+| username | String | The username used to authenticate with Freshdesk. |
+| password | String | The password used to authenticate with Freshdesk. |
 
 ## Examples
 The following code example demonstrates this constructor.
