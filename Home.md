@@ -8,7 +8,6 @@ Both [RestSharp](https://github.com/restsharp/RestSharp) and [Newtonsoft.Json](h
 | Category | List | Search | Get | Create | Update | Delete |
 | --- | --- | --- | --- | --- | --- | --- |
 | Agents | :x: | :x: | :x: | :x: | :x: | :x: |
-| Agents | :x: | :x: | :x: | :x: | :x: | :x: |
 | Business Hours | :x: | :x: | :x: | :heavy_minus_sign: | :heavy_minus_sign: | :heavy_minus_sign: |
 | Companies | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Contacts | :page_facing_up: | :heavy_check_mark: | :page_facing_up: | :page_facing_up: | :page_facing_up: | :page_facing_up: |
