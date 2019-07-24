@@ -30,7 +30,9 @@ namespace ConsoleApplication
     {
         static void Main(string[] args)
         {
-            FreshdeskClient freshdesk = new FreshdeskClient("yourcompany.freshdesk.com", "yourapikey", "X");
+            string freshdeskDomain = "yourcompany.freshdesk.com";
+            string apiKey = "yourapikey";
+            FreshdeskClient freshdesk = new FreshdeskClient(freshdeskDomain, apiKey, "X");
             NewContact newContact = new NewContact();
             newContact.Name = "Iosef Tarasov";
             newContact.Email = "iosef tarasov@mafia.ru";
