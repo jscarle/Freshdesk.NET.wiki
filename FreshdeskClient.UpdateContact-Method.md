@@ -1,5 +1,5 @@
 # UpdateContact(Contact)
-Updates an existing contact and if successful returns the updated contact.
+Updates an existing contact and returns the updated contact.
 
 ```csharp
 public (Response, Contact) UpdateContact(Contact contact);
@@ -16,7 +16,7 @@ public (Response, Contact) UpdateContact(Contact contact);
 | Type | Description |
 | --- | --- |
 | Response | The server response that was returned by the request. |
-| Contact | The updated contact. Returns _null_ if the contact was not updated. |
+| Contact | The updated contact. Is _null_ if the contact was not updated. |
 
 ## Examples
 The following code example demonstrates this method.
