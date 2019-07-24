@@ -1,3 +1,11 @@
+# Overloads
+| Method | Description |
+| --- | --- |
+| [GetContacts()](https://github.com/jscarle/Freshdesk.NET/wiki/FreshdeskClient.GetContacts-Method#getcontacts) | Retrieves all contacts and returns them as a single list object. |
+| [GetContacts(NameValueCollection)](https://github.com/jscarle/Freshdesk.NET/wiki/FreshdeskClient.GetContacts-Method#getcontactsnamevaluecollection) | Retrieves contacts according to the filters specified and returns them as a single list object. |
+
+***
+
 # GetContacts()
 Retrieves all contacts and returns them as a single list object.
 
@@ -40,7 +48,7 @@ Caution should be used with this method. As long as the server returns a next pa
 ***
 
 # GetContacts(NameValueCollection)
-Retrieves all contacts and returns them as a single list object.
+Retrieves contacts according to the filters specified and returns them as a single list object.
 
 ```csharp
 public (Response, List<Contact>) GetContacts(NameValueCollection filter);
