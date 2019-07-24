@@ -33,4 +33,4 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-Credentials can either be in the form of the username and password of an authorised Freshdesk Agent or simply the API key. If using the API key, the API key must be passed as the _username_ and X as the _password_.
+:information_source: Credentials can either be in the form of the username and password of an authorised Freshdesk Agent or simply the API key. If using the API key, the API key must be passed as the _username_ and X as the _password_.
