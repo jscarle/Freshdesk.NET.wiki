@@ -29,6 +29,9 @@ namespace ConsoleApplication
         static void Main(string[] args)
         {
             FreshdeskClient freshdesk = new FreshdeskClient("yourcompany.freshdesk.com", "yourapikey", "X");
+            string freshdeskDomain = "yourcompany.freshdesk.com";
+            string apiKey = "yourapikey";
+            FreshdeskClient freshdesk = new FreshdeskClient(freshdeskDomain, apiKey, "X");
             Response response = freshdesk.DeleteContact(28000000001);
             if (response.StatusCode == HttpStatusCode.OK)
                 Console.WriteLine("Iosef didn't make it.");
