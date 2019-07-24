@@ -47,7 +47,7 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-The Response StatusCode will return HttpStatusCode.NoContent if the contact was successfully deleted.
+:information_source: The Response StatusCode will return HttpStatusCode.NoContent if the contact was successfully deleted.
 
 ***
 
@@ -93,4 +93,4 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-The Response StatusCode will return HttpStatusCode.NoContent if the contact was successfully deleted.
+:information_source: The Response StatusCode will return HttpStatusCode.NoContent if the contact was successfully deleted.
