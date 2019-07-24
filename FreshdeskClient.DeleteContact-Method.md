@@ -1,5 +1,5 @@
 # DeleteContact(Int64, Boolean)
-Deletes an existing contact.
+Deletes a contact.
 
 ```csharp
 public Response DeleteContact(long contactID, bool permanently);
