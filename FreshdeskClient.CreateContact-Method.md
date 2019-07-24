@@ -1,0 +1,46 @@
+# CreateContact(NewContact)
+Creates a new contact and if successful returns the created contact.
+
+```csharp
+public (Response, Contact) CreateContact(NewContact contact);
+```
+
+## Parameters
+| Name | Type | Description |
+| --- | --- | --- |
+| contact | NewContact | The information used to create the new contact. |
+
+## Returns
+*This method is returned as a [Tuple](https://docs.microsoft.com/en-us/dotnet/csharp/tuples).*
+
+| Type | Description |
+| --- | --- |
+| Response | The server response that was returned by the request. |
+| Contact | The created contact. Returns null if the contact was not created. |
+
+## Examples
+The following code example demonstrates this method.
+
+```csharp
+using Freshdesk;
+
+namespace ConsoleApplication
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            FreshdeskClient freshdesk = new FreshdeskClient("yourcompany.freshdesk.com", "yourapikey", "X");
+            NewContact newContact = new NewContact();
+            newContact.Name = "Iosef Tarasov";
+            newContact.Email = "iosef tarasov@mafia.ru";
+            (Response response, Contact contact) = freshdesk.CreateContact(newContact);
+            if (response.StatusCode == HttpStatusCode.Created)
+                Console.WriteLine(contact.ID);
+        }
+    }
+}
+```
+
+## Remarks
+The Response StatusCode will return HttpStatusCode.Created if the contact was successfully created.
