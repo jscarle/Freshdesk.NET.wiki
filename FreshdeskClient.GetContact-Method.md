@@ -42,4 +42,4 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-The Response StatusCode will return HttpStatusCode.OK if the contact was successfully retrieved.
+:information_source: The Response StatusCode will return HttpStatusCode.OK if the contact was successfully retrieved.
