@@ -45,6 +45,8 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
+:information_source: The Response StatusCode will return HttpStatusCode.OK if the contact was successfully retrieved.
+
 :warning: Caution should be used with this method. As long as the server returns a next page, results will continue to be aggregated to the list until there are no more pages. If the account contains a large number of contacts, this method may take a very long time to complete.
 
 ***
@@ -95,4 +97,6 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
+:information_source: The Response StatusCode will return HttpStatusCode.OK if the contact was successfully retrieved.
+
 :warning: Caution should be used with this method. As long as the server returns a next page, results will continue to be aggregated to the list until there are no more pages. If the account contains a large number of contacts, this method may take a very long time to complete.
