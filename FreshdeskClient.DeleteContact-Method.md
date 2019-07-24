@@ -93,4 +93,4 @@ namespace ConsoleApplication
 ```
 
 ## Remarks
-The Response StatusCode will return HttpStatusCode.OK if the contact was successfully deleted.
+The Response StatusCode will return HttpStatusCode.NoContent if the contact was successfully deleted.
