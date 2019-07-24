@@ -9,7 +9,7 @@ public Response DeleteContact(long contactID, bool permanently);
 | Name | Type | Description |
 | --- | --- | --- |
 | contactID | [Int64](https://docs.microsoft.com/en-us/dotnet/api/system.int64) | The ID of the contact to delete. |
-| permanently | [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean) | If true the deletion is permanent, otherwise a soft-delete is performed. |
+| permanently | [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean) | If _true_ the deletion is permanent, otherwise a soft-delete is performed. |
 
 ## Returns
 | Type | Description |
