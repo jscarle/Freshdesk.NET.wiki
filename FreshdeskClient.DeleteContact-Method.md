@@ -1,3 +1,11 @@
+# Overloads
+| Method | Description |
+| --- | --- |
+| [DeleteContact(Int64)](https://github.com/jscarle/Freshdesk.NET/wiki/FreshdeskClient.DeleteContact-Method#deletecontactint64) | Deletes a contact. |
+| [DeleteContact(Int64, Boolean)](https://github.com/jscarle/Freshdesk.NET/wiki/FreshdeskClient.DeleteContact-Method#deletecontactint64-boolean) | Deletes a contact permanently. |
+
+***
+
 # DeleteContact(Int64)
 Deletes a contact.
 
