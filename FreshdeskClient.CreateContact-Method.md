@@ -16,7 +16,7 @@ public (Response, Contact) CreateContact(NewContact contact);
 | Type | Description |
 | --- | --- |
 | Response | The server response that was returned by the request. |
-| Contact | The created contact. Returns null if the contact was not created. |
+| Contact | The created contact. Returns _null_ if the contact was not created. |
 
 ## Examples
 The following code example demonstrates this method.
