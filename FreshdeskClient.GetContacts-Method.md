@@ -33,7 +33,9 @@ namespace ConsoleApplication
     {
         static void Main(string[] args)
         {
-            FreshdeskClient freshdesk = new FreshdeskClient("yourcompany.freshdesk.com", "yourapikey", "X");
+            string freshdeskDomain = "yourcompany.freshdesk.com";
+            string apiKey = "yourapikey";
+            FreshdeskClient freshdesk = new FreshdeskClient(freshdeskDomain, apiKey, "X");
             (Response response, List<Contact> contacts) = freshdesk.GetContacts();
             if (response.StatusCode == HttpStatusCode.OK)
                 Console.WriteLine(contacts.Count);
@@ -79,7 +81,9 @@ namespace ConsoleApplication
     {
         static void Main(string[] args)
         {
-            FreshdeskClient freshdesk = new FreshdeskClient("yourcompany.freshdesk.com", "yourapikey", "X");
+            string freshdeskDomain = "yourcompany.freshdesk.com";
+            string apiKey = "yourapikey";
+            FreshdeskClient freshdesk = new FreshdeskClient(freshdeskDomain, apiKey, "X");
             NameValueCollection filters = new NameValueCollection();
             filters.Add("email", "john.wick@hightable.org");
             (Response response, List<Contact> contacts) = freshdesk.GetContacts(filters);
