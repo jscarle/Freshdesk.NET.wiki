@@ -1,5 +1,5 @@
 # CreateContact(NewContact)
-Creates a new contact and if successful returns the created contact.
+Creates a new contact and returns the created contact.
 
 ```csharp
 public (Response, Contact) CreateContact(NewContact contact);
