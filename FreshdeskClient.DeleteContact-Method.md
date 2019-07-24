@@ -39,7 +39,7 @@ namespace ConsoleApplication
             string apiKey = "yourapikey";
             FreshdeskClient freshdesk = new FreshdeskClient(freshdeskDomain, apiKey, "X");
             Response response = freshdesk.DeleteContact(28000000001);
-            if (response.StatusCode == HttpStatusCode.OK)
+            if (response.StatusCode == HttpStatusCode.NoContent)
                 Console.WriteLine("Iosef didn't make it.");
         }
     }
@@ -85,7 +85,7 @@ namespace ConsoleApplication
             string apiKey = "yourapikey";
             FreshdeskClient freshdesk = new FreshdeskClient(freshdeskDomain, apiKey, "X");
             Response response = freshdesk.DeleteContact(28000000001, true);
-            if (response.StatusCode == HttpStatusCode.OK)
+            if (response.StatusCode == HttpStatusCode.NoContent)
                 Console.WriteLine("Iosef didn't make it.");
         }
     }
