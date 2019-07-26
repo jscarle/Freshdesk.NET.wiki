@@ -4,6 +4,9 @@ This Wiki serves as the complete documentation for the Freshdesk.NET project.
 ## Dependencies
 Both [RestSharp](https://github.com/restsharp/RestSharp) and [Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json) are required dependencies.
 
+## Asynchronous Methods
+This library uses the [Task-based asynchronous pattern (TAP)](https://docs.microsoft.com/en-us/dotnet/standard/asynchronous-programming-patterns/task-based-asynchronous-pattern-tap) model for its asynchronous methods. Simply add Async to the end of any method name for the asynchronous version of the method.
+
 ## Progress of Development
 | Category | List | Search | Get | Create | Update | Delete |
 | --- | --- | --- | --- | --- | --- | --- |
